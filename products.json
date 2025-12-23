@@ -1,0 +1,9 @@
+[
+    {
+        "id": 1,
+        "name": "Test",
+        "price": "2",
+        "stock": "2",
+        "category": "Test"
+    }
+]
